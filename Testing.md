@@ -1,3 +1,4 @@
+## Faux Testing ##
 The Travis testing process can be simulated on a local PC by following these steps:
 * Setup DAQ using `sudo bin/setup_daq`
 * Delete the local and inst folders
